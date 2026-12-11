@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="도준이키우기">
 <link rel="manifest" href="./manifest.webmanifest?v=20260917-v48&r=20260924-v80-simpleprep1">
 <link rel="icon" href="./icons/icon-192.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="./icons/icon-192.svg">
+<link rel="apple-touch-icon" href="./icons/icon-192.svg">h
 <title>도준이키우기</title>
 <style>html,body{margin:0;height:100%;background:#FFF8F1}#app{border:0;width:100%;height:100dvh;display:block;visibility:hidden;opacity:0;pointer-events:none}#boot{position:fixed;inset:0;display:grid;place-items:center;background:#FFF8F1;color:#7C7065;font:700 14px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;z-index:2}</style>
 </head>
@@ -143,7 +143,7 @@
                                             const ai=d.createElement('script');
                                             ai.id='v46-health-import-script';
                                             ai.src='./legacy-health-v46-import.js?v=20260916-v46&r=20260924-v80-simpleprep1';
-                                            d.head.appendChild(ai);
+                                            ai.onload=function(){if(d.getElementById('v81-simple-script'))return;var az=d.createElement('script');az.id='v81-simple-script';az.src='./dojun-simple-v81.js';d.head.appendChild(az);};d.head.appendChild(ai);
                                           };
                                           d.head.appendChild(aj);
                                         };
