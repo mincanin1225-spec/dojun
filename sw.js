@@ -1,5 +1,5 @@
-const CACHE='dojun-pwa-v81-simple';
-const CORE=['./dojun-simple-v81.js',
+const CACHE='dojun-pwa-v81b';
+const CORE=['./dojun-simple-v81b.js',
   './meal-stock-v66.js','./meal-workflow-v70.js','./legacy-inventory-v61-photo.js',
   './','./index.html','./manifest.webmanifest','./legacy-v70.html',
   './icons/icon-192.svg','./icons/icon-512.svg',
